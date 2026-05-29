@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Конструктор карточек</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">Aa</span>
+          <div>
+            <h1>Конструктор карточек</h1>
+            <p>Фото, текст, сетка, библиотека</p>
+          </div>
+        </div>
+        <nav class="screen-tabs" aria-label="Экраны">
+          <button class="tab-button active" type="button" data-view="builder">Конструктор</button>
+          <button class="tab-button" type="button" data-view="board">Библиотека</button>
+        </nav>
+      </header>
+
+      <main class="main">
+        <section class="screen builder-screen active" id="builderScreen" aria-labelledby="builderTitle">
+          <aside class="panel tools-panel">
+            <h2 id="builderTitle">Карточка</h2>
+            <div class="button-stack">
+              <button class="primary-button" id="saveCardButton" type="button">Сохранить</button>
+              <button id="newCardButton" type="button">Новая карточка</button>
+              <button id="changePhotoButton" type="button">Сменить фото</button>
+              <button id="addTextButton" type="button">Добавить текст</button>
+            </div>
+            <div class="photo-meta" id="photoStatus">Фото загружается</div>
+          </aside>
+
+          <section class="workbench">
+            <div class="grid-shell builder-grid-shell" aria-label="Редактор карточки">
+              <div class="grid-corner"></div>
+              <div class="column-labels" id="builderColumnLabels" aria-hidden="true"></div>
+              <div class="row-labels" id="builderRowLabels" aria-hidden="true"></div>
+              <div class="image-stage" id="imageStage">
+                <div class="stage-empty" id="stageEmpty">Фото</div>
+                <div class="grid-lines" aria-hidden="true"></div>
+                <div class="text-layer" id="textLayer"></div>
+              </div>
+            </div>
+          </section>
+
+          <aside class="panel inspector-panel">
+            <h2>Текст</h2>
+            <label>
+              <span>Содержимое</span>
+              <textarea id="textValue" rows="4" placeholder="Ваш текст"></textarea>
+            </label>
+            <label>
+              <span>Ячейки</span>
+              <input id="rangeValue" type="text" inputmode="text" placeholder="A1:D2">
+            </label>
+            <label>
+              <span>Размер</span>
+              <input id="fontSizeValue" type="range" min="14" max="72" value="32">
+            </label>
+            <label>
+              <span>Цвет</span>
+              <input id="colorValue" type="color" value="#ffffff">
+            </label>
+            <label>
+              <span>Фон</span>
+              <select id="backgroundValue">
+                <option value="rgba(0, 0, 0, 0.42)">Темный</option>
+                <option value="rgba(255, 255, 255, 0.72)">Светлый</option>
+                <option value="rgba(23, 107, 93, 0.72)">Зеленый</option>
+                <option value="rgba(182, 95, 42, 0.72)">Медный</option>
+                <option value="transparent">Нет</option>
+              </select>
+            </label>
+            <label>
+              <span>Выравнивание</span>
+              <select id="alignValue">
+                <option value="center">Центр</option>
+                <option value="left">Слева</option>
+                <option value="right">Справа</option>
+              </select>
+            </label>
+            <button class="danger-button" id="deleteTextButton" type="button">Удалить текст</button>
+          </aside>
+        </section>
+
+        <section class="screen gallery-screen" id="galleryScreen" aria-labelledby="libraryTitle">
+          <aside class="panel library-panel">
+            <div class="panel-heading">
+              <h2 id="libraryTitle">Библиотека</h2>
+              <span id="libraryCount">0</span>
+            </div>
+            <div class="library-list" id="libraryList"></div>
+          </aside>
+
+          <section class="board-section">
+            <div class="board-toolbar">
+              <div>
+                <h2>Сетка</h2>
+                <p id="boardCount">0 карточек</p>
+              </div>
+              <button id="clearBoardButton" type="button">Очистить</button>
+            </div>
+
+            <div class="grid-shell board-grid-shell" aria-label="Сетка библиотеки">
+              <div class="grid-corner"></div>
+              <div class="column-labels" id="boardColumnLabels" aria-hidden="true"></div>
+              <div class="row-labels" id="boardRowLabels" aria-hidden="true"></div>
+              <div class="board-grid" id="boardGrid"></div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" hidden></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

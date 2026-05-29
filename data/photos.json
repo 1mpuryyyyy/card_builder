@@ -1,0 +1,29 @@
+{
+  "photos": [
+    {
+      "id": "cataas-random",
+      "provider": "Cataas fallback",
+      "template": "https://cataas.com/cat?width=1200&height=900&fit=cover&seed={seed}"
+    },
+    {
+      "id": "cataas-cute",
+      "provider": "Cataas fallback",
+      "template": "https://cataas.com/cat/cute?width=1200&height=900&fit=cover&seed={seed}"
+    },
+    {
+      "id": "cataas-orange",
+      "provider": "Cataas fallback",
+      "template": "https://cataas.com/cat/orange?width=1200&height=900&fit=cover&seed={seed}"
+    },
+    {
+      "id": "cataas-sleepy",
+      "provider": "Cataas fallback",
+      "template": "https://cataas.com/cat/sleepy?width=1200&height=900&fit=cover&seed={seed}"
+    },
+    {
+      "id": "cataas-small",
+      "provider": "Cataas fallback",
+      "template": "https://cataas.com/cat/small?width=1200&height=900&fit=cover&seed={seed}"
+    }
+  ]
+}

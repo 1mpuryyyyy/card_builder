@@ -1,0 +1,13 @@
+{
+  "name": "cat-card-grid-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small pure JS card constructor with a local JSON photo database and localStorage persistence.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
